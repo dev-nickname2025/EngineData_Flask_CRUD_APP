@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Engine Data</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <h1>Engine Data Dashboard</h1>
+
+    <form id="addForm">
+        <input type="number" id="temperature" placeholder="Temperature" required>
+        <input type="number" id="rpm" placeholder="RPM" required>
+        <input type="number" id="fuel_level" placeholder="FUEL LEVEL" required>
+        <input type="text" id="status" placeholder="STATUS" required>
+        <button type="submit">Add Data</button>
+    </form>
+
+    <hr>
+    <div id="dataList"></div>
+
+    <script type="module" src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
